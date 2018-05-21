@@ -5,6 +5,10 @@
 
 # Projets
 
+[[LVP CoD News]]
+
+[[Confessions]]
+
 # Documentation
 
 ## Methods
