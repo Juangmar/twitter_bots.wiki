@@ -1,5 +1,4 @@
-# About 'TWITTER BOTS'
-A few twitter bots and it's API documentartion
+A few hints about 'twitter bots' and it's API documentartion
 
 ## Getting Started
 
